@@ -1,6 +1,6 @@
 ### Hi there 👋, I'm Jon
 
-I'm a Healthcare Analytics professional with a doctorate (DPT), 15+ years experience in healthcare and an additional 3+ years experience in healthcare data analytics working with medical & pharmacy claims, registry data, EMR/EHR data, and creating AI-enabled solutions on a daily basis.  I have deep clinical knowledge within the healthcare system in a variety of settings, excellent attention to detail, and experience in data modeling, statistics & visualization.  Coworkers and stakeholders praise my analytical capabilities and technical proficiency in solving complex analytical problems, along with strong written & verbal communication skills to convey the end results.  
+I'm a Healthcare Analytics professional with a doctorate (DPT), 15+ years experience in healthcare and an additional 3+ years experience in healthcare data analytics working with medical & pharmacy claims, registry data, EMR/EHR data, and creating AI-enabled solutions on a daily basis.  I have deep clinical knowledge within the healthcare system in a variety of settings, excellent attention to detail, and experience in data modeling, statistics & visualization.  Coworkers and stakeholders praise my analytical capabilities and technical proficiency in solving complex analytical problems, along with strong written & oral communication skills to convey the end results.  
 
 • Extensive experience with data analysis via SQL, Python (pandas) & R Studio (dplyr), database ETL, quality assurance, governance & compliance
 
